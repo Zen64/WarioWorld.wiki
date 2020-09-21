@@ -4,4 +4,6 @@
 * [Audio](https://github.com/Zen64/WarioWorld/wiki/Audio)
 * [Audio Instructions](https://github.com/Zen64/WarioWorld/wiki/Audio-Instructions)
 
-##test
+##RSC
+
+* RSC
