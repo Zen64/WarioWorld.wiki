@@ -6,4 +6,4 @@
 
 ## RSC
 
-* temp
+* [Models, Animations, Textures (rsc)](https://github.com/Zen64/WarioWorld/wiki/rsc)
