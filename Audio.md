@@ -11,10 +11,7 @@ The DSP files in this folder are all streamed music files, which are all using a
 ### Tools
 [vgmstream](https://github.com/losnoco/vgmstream) is capable of decoding these files to WAV with many additional options. 
 
-
-### Audacity
-
-This [custom build of Audacity](https://github.com/jackoalan/audacity) is capable of decoding (importing) and encoding (exporting) with proper loop points. (Tested and working with Wario World.)
+[Custom Audacity](https://github.com/jackoalan/audacity) is capable of decoding (importing) and encoding (exporting) with proper loop points. (Tested and working with Wario World.)
 
 ***
 
