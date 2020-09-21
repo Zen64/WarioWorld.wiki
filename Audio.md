@@ -6,6 +6,8 @@ For instructions on how to use these tools, visit [this page.](https://github.co
 
 The DSP files in this folder are all streamed music files, which are all using a proprietary codec (ADPCM) made by Nintendo and is used in GameCube, Wii, and certain Wii U titles. 
 
+[Song List](https://github.com/Zen64/WarioWorld/wiki/Song-List)
+
 ### Tools
 [vgmstream](https://github.com/losnoco/vgmstream) is capable of decoding these files to WAV with many additional options. 
 
