@@ -10,7 +10,7 @@ x
 
 ### Audacity Instructions
 
-[This custom build of Audacity](https://github.com/jackoalan/audacity) is capable of decoding (importing) and encoding (exporting) with proper loop points. (Tested and working with Wario World.)
+This [custom build of Audacity](https://github.com/jackoalan/audacity) is capable of decoding (importing) and encoding (exporting) with proper loop points. (Tested and working with Wario World.)
 
 
 ***
@@ -19,7 +19,7 @@ x
 # sfx
 The four files in this folder are files that make up a MusyX project.
 ### Tools
-[Amuse from AxioDL](https://github.com/AxioDL/amuse) is a tool capable of loading and creating MusyX projects.
+[Amuse](https://github.com/AxioDL/amuse) is a tool capable of loading and creating MusyX projects.
 
 ### Amuse Instructions
 (Note: Creating and importing a new MusyX project has not been tested yet.)
