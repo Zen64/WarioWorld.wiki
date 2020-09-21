@@ -7,12 +7,14 @@ There are 8 different mini-games that can be played using a GameBoy Advance and 
 * Italian (it)
 * Japanese (jp)
 
-Game | File
+|Game| File|
+|---------|---------|
 ? | MIW_JC_A
 ? | MIW_JC_B
 ? | MIW_JC_C
 ? | MIW_JC_D
 
 Each of these files has a corresponding SPL binary. For example:
-File | SPL
+|File| SPL|
+|---------|---------|
 MIW_JC_A | MIW_JC_A_SPL
