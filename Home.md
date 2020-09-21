@@ -1,5 +1,5 @@
 **Table of Contents**
-* Filesystem
+* Formats
 * Audio
 * Models & Animations
 * GBA
