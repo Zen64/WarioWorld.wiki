@@ -3,24 +3,24 @@ RSC files are archives for Wario World. These files store models, textures, anim
 
 |Game| Contents|
 |---------|---------|
-AB11 |
-AB12 | 
-AB21 | 
-AB22 | 
-AB41 | 
-AB42 | 
-AB51 | 
-AB52 | 
-AED | 
-AF11 | 
-AF12 | 
-AF13 | 
-AF21 | 
-AF22 | 
-AF23 | 
-AF41 | 
-AF42 | 
-AF43 | 
+AB11 | Greenfist Boss Room
+AB12 | Sandworm Boss Room
+AB21 | Brawl Doll Boss Room
+AB22 | Clown-a-Round Boss Room
+AB41 | Winter Windster Boss Room
+AB42 | Spideraticus Boss Room
+AB51 | Mean Emcee Boss Room
+AB52 | Ironsider Boss Room
+AED | Flat gray plane (Spriteling dance cutscene?)
+AF11 | Greenhorn Forest
+AF12 | Greenhorn Ruins
+AF13 | DinoMighty Boss Room
+AF21 | Horror Manor
+AF22 | Wonky Circus
+AF23 | Dual Dragon Boss Room
+AF41 | Shivering Mountains
+AF42 | Beanstalk Way
+AF43 | Red-Brief J
 AF51 | 
 AF52 | 
 AF53 | 
