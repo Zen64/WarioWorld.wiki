@@ -7,7 +7,7 @@
 
 ## RSC
 
-* [RSC](https://github.com/Zen64/WarioWorld/wiki/rsc)
+* [Archives](https://github.com/Zen64/WarioWorld/wiki/rsc)
 
 ## GBA
 
