@@ -20,28 +20,28 @@ AF22 | Wonky Circus
 AF23 | Dual Dragon Boss Room
 AF41 | Shivering Mountains
 AF42 | Beanstalk Way
-AF43 | Red-Brief J
-AF51 | 
-AF52 | 
-AF53 | 
-AOP | 
-AP11 | 
-AP12 | 
-AP21 | 
-AP22 | 
-AP41 | 
-AP42 | 
-AP51 | 
-AP52 | 
-APF | 
-AR11 | 
-AR12 | 
-AR21 | 
-AR22 | 
-AR41 | 
-AR42 | 
-AR51 | 
-AR52 | 
+AF43 | Red-Brief J Boss Room
+AF51 | Mirror Mansion
+AF52 | Pecan Sands
+AF53 | Captain Skull Boss Room
+AOP | Wario's Castle (Title)
+AP11 | Greenhorn Forest Unithorn Room
+AP12 | Greenhorn Ruins Unithorn Room
+AP21 | Horror Manor Unithorn Room
+AP22 | Wonky Circus Unithorn Room
+AP41 | Shivering Mountains Unithorn Room
+AP42 | Beanstalk Way Unithorn Room
+AP51 | Mirror Mansion Unithorn Room
+AP52 | Pecan Sands Unithorn Room
+APF | HUB World (All areas)
+AR11 | Greenhorn Forest Puzzle Room
+AR12 | Greenhorn Ruins Puzzle Room
+AR21 | Horror Manor Puzzle Room
+AR22 | Wonky Circus Puzzle Room
+AR41 | Shivering Mountains Puzzle Room
+AR42 | Beanstalk Way Puzzle Room
+AR51 | Mirror Mansion Puzzle Room
+AR52 | Pecan Sands Puzzle Room
 ATT | 
 BOSS | 
 CB11 | 
