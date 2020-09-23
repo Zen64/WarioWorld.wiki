@@ -1,5 +1,5 @@
 # RSC
-RSC files are archives for Wario World. These files store models, textures, animations, and other general-use assets.
+RSC files are archives for Wario World. These files store models, textures, and animations.
 
 |Game| Contents|
 |---------|---------|
