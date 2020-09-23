@@ -24,7 +24,7 @@ AF43 | Red-Brief J Boss Room
 AF51 | Mirror Mansion
 AF52 | Pecan Sands
 AF53 | Captain Skull Boss Room
-AOP | Wario's Castle (Title)
+AOP | Wario's Castle (1?)
 AP11 | Greenhorn Forest Unithorn Room
 AP12 | Greenhorn Ruins Unithorn Room
 AP21 | Horror Manor Unithorn Room
@@ -42,34 +42,34 @@ AR41 | Shivering Mountains Puzzle Room
 AR42 | Beanstalk Way Puzzle Room
 AR51 | Mirror Mansion Puzzle Room
 AR52 | Pecan Sands Puzzle Room
-ATT | 
-BOSS | 
-CB11 | 
-CB12 | 
-CB21 | 
-CB22 | 
-CB41 | 
-CB42 | 
-CB51 | 
-CB52 | 
-CED | 
-CF11 | 
-CF12 | 
-CF13 | 
-CF21 | 
-CF22 | 
-CF23 | 
-CF41 | 
-CF42 | 
-CF43 | 
-CF51 | 
-CF52 | 
-CF53 | 
-COP | 
-CP52 | 
-CPF | 
-CTT | 
-IGNITE | 
-UGP | 
-UGR | 
-UNIV | 
+ATT | Wario's Castle (2? No loot on ground)
+BOSS | Post-boss Wario (victory animation)
+CB11 | Greenfist
+CB12 | Sand Worm
+CB21 | Brawl Doll
+CB22 | Clown-a-Round
+CB41 | Winter Windster
+CB42 | Spideraticus
+CB51 | Mean Emcee
+CB52 | Ironsider
+CED | Spriteling
+CF11 | Greenhorn Forest Objects
+CF12 | [Won't Load]
+CF13 | DinoMighty
+CF21 | [Won't Load]
+CF22 | Wonky Circus Objects
+CF23 | [Won't Load]
+CF41 | Shivering Mountain Objects
+CF42 | Beanstalk Way Objects
+CF43 | [Main Mesh Corrupted]
+CF51 | Mirror Mansion Objects
+CF52 | Pecan Sands Objects
+CF53 | Captain Skull
+COP | [Won't Load]
+CP52 | [Won't Load]
+CPF | HUB Objects
+CTT | Save Books (Red & Green)
+IGNITE | [Unknown?]
+UGP | [Won't Load]
+UGR | Interactables (Spring, taxi-arrow, etc)
+UNIV | Universal Objects (Wario, coins, X-blocks, etc)
