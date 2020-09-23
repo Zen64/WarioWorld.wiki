@@ -1,7 +1,7 @@
 # RSC
 RSC files are archives that store models, textures, and animations.
 
-|Game| Contents|
+|Archive| Contents|
 |---------|---------|
 AB11 | Greenfist Boss Room
 AB12 | Sandworm Boss Room
