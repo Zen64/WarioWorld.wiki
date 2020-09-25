@@ -41,8 +41,8 @@ endcl3_0
 endcl3_1
 endcl4_0
 endcl4_1
-endsong_0
-endsong_1
+endsong_0 | Credits (L)
+endsong_1 | Credits (R)
 event_0
 event_1
 ghost-ship_0
@@ -55,8 +55,8 @@ hall_0
 hall_1
 highway_0
 highway_1
-home_0
-home_1
+home_0 | Platforming Puzzle (L)
+home_1 | Platforming Puzzle (R)
 horror-house_0
 horror-house_1
 intend_0
@@ -65,8 +65,8 @@ itcl1_0
 itcl1_1
 itcl2_0
 itcl2_1
-kobito_0
-kobito_1
+kobito_0 | Unused (L)
+kobito_1 | Unused (R)
 kogarashi_0
 kogarashi_1
 kumo_0
@@ -85,14 +85,14 @@ nightwalk_0
 nightwalk_1
 opening-se_0
 opening-se_1
-option_0
-option_1
+option_0 | Prologue (L)
+option_1 | Prologue (R)
 oshioki_0
 oshioki_1
 over_0
 over_1
-sabaku_0
-sabaku_1
+sabaku_0 | Unused (L)
+sabaku_1 | Unused (R)
 sclear_0
 sclear_1
 sky_0
@@ -105,13 +105,13 @@ star_0
 star_1
 tackleboss_0
 tackleboss_1
-theme_0
-theme_1
+theme_0 | (Japan) Black Jewel Phase 2 (L)
+theme_1 | (Japan) Black Jewel Phase 2 (R)
 thunder_0
 thunder_1
-title_0 | Main HUB(L)
-title_1 | Main HUB(R)
-wario_0 | Greenhorn Forest(L)
-wario_1 | Greenhorn Forest(R)
-woods_0 | Greenhorn Forest HUB(L)
-woods_1 | Greenhorn Forest HUB(R)
+title_0 | Main Hub (L)
+title_1 | Main Hub  (R)
+wario_0 | Greenhorn Forest (L)
+wario_1 | Greenhorn Forest (R)
+woods_0 | Greenhorn Forest HUB (L)
+woods_1 | Greenhorn Forest HUB (R)
