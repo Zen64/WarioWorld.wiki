@@ -2,9 +2,9 @@
 |Filename | Song|
 |---------|---------|
 angel_0 | Brawl Doll (L)
-angel_1 Brawl Doll (R)
+angel_1 | Brawl Doll (R)
 antboss_0 | Sandworm (L)
-antboss_1 Sandworm (R)
+antboss_1 | Sandworm (R)
 arrtheme_0 | Pecan Sands (L)
 arrtheme_1 | Pecan Sands (R)
 bigboss_0 | Black Jewel (L)
