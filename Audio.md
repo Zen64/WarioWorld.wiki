@@ -1,6 +1,3 @@
-# Instructions
-For instructions on how to use these tools, visit [this page.](https://github.com/Zen64/WarioWorld/wiki/Audio-Instructions)
-
 # bgm
 [DSP format documentation.](https://www.metroid2002.com/retromodding/wiki/DSP_(File_Format))
 
