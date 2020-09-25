@@ -1,36 +1,36 @@
 # Song List
 |Filename | Song|
 |---------|---------|
-angel_0
-angel_1
-antboss_0
-antboss_1
-arrtheme_0
-arrtheme_1
-bigboss_0
-bigboss_1
-boss1_0
-boss1_1
-box_0
-box_1
-cave_0
-cave_1
-cemetery_0
-cemetery_1
-circus_0
-circus_1
-clear_0
-clear_1
-conti_0
-conti_1
+angel_0 | Brawl Doll (L)
+angel_1 Brawl Doll (R)
+antboss_0 | Sandworm (L)
+antboss_1 Sandworm (R)
+arrtheme_0 | Pecan Sands (L)
+arrtheme_1 | Pecan Sands (R)
+bigboss_0 | Black Jewel (L)
+bigboss_1 | Black Jewel (R)
+boss1_0 | DinoMighty (L)
+boss1_1 | DinoMighty (R)
+box_0 | (Hub) Treasure Chest Area (L)
+box_1 | (Hub) Treasure Chest Area (R)
+cave_0 | Puzzle Room (L)
+cave_1 | Puzzle Room (R)
+cemetery_0 | (Hub) Spooktastic World (L)
+cemetery_1 | (Hub) Spooktastic World (R)
+circus_0 | Wonky Circus (L)
+circus_1 | Wonky Circus (R)
+clear_0 | Boss Clear (L)
+clear_1 | Boss Clear (R)
+conti_0 | Continue (L)
+conti_1 | Continue (R)
 crystal_0
 crystal_1
-data_0
-data_1
-desert_0
-desert_1
-dinoboss_0
-dinoboss_1
+data_0 | Unused (L)
+data_1 | Unused (R)
+desert_0 | (Hub) Sparkle Land (L)
+desert_1 | (Hub) Sparkle Land (R)
+dinoboss_0 | Greenfist (L)
+dinoboss_1 | Greenfist (R)
 dwartdance_0
 dwartdance_1
 endcl1_0
